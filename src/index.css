@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #003087;
+  --primary-dark: #001f5b;
+  --primary-light: #1a4fa0;
+  --red: #CC0000;
+  --red-light: #e63030;
+  --gold: #f0a500;
+  --white: #ffffff;
+  --light-gray: #f4f6f9;
+  --gray: #dde3ef;
+  --text: #1a1a2e;
+  --text-light: #5a6278;
+  --shadow: 0 4px 20px rgba(0, 48, 135, 0.1);
+  --shadow-lg: 0 10px 40px rgba(0, 48, 135, 0.15);
+  --radius: 16px;
+  --radius-sm: 8px;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+  background: var(--white);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a { text-decoration: none; }
+
+img { max-width: 100%; }
+
+h1, h2, h3, h4 { line-height: 1.25; }
